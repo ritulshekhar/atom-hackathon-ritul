@@ -1,0 +1,12 @@
+{
+  "name": "atomquest-goal-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "build": "rm -rf dist && mkdir -p dist/src && cp index.html architecture.svg README.md dist/ && test ! -f qa-screenshot.png || cp qa-screenshot.png dist/ && cp src/app.js src/styles.css dist/src/"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
